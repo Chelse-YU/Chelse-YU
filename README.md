@@ -9,7 +9,7 @@ I'm **Chelse Yu**
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img
