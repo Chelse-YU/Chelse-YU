@@ -13,7 +13,7 @@ I'm **Chelse Yu**
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Chelse-YU&show_icons=true&theme=dracula&hide_border=true&cache_seconds=86400"
+    src="https://github-stats-extended.vercel.app/api?username=Chelse-YU&show_icons=true&theme=dracula&hide_border=true"
     alt="Chelse's GitHub Stats"
     height="165"
   />
